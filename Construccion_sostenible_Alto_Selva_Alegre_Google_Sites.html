@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Proyecto de construcción sostenible en Alto Selva Alegre: costos, ahorro energético y confort térmico.">
+<title>Construcción sostenible | Alto Selva Alegre</title>
+<style>
+:root{--ink:#172b25;--muted:#60736b;--green:#1f6b50;--mint:#e8f3ed;--sand:#f5f1e8;--gold:#d79b3d;--line:#dce5df;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f9f7;color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:var(--green)}.hero{background:linear-gradient(120deg,rgba(13,49,38,.94),rgba(31,107,80,.82)),linear-gradient(45deg,#244c3c,#8ba991);color:white;padding:76px 22px 64px}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:800;color:#c5e5d3}.hero h1{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.04;max-width:850px;margin:14px 0}.hero p{font-size:1.15rem;max-width:730px;color:#e6f1eb}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.chip{border:1px solid #ffffff55;border-radius:30px;padding:7px 13px;font-size:.9rem}
+nav{position:sticky;top:0;background:#fffF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+.navinner{max-width:1120px;margin:auto;padding:10px 22px;display:flex;gap:8px;overflow:auto;white-space:nowrap}nav a{text-decoration:none;font-size:.88rem;font-weight:650;padding:7px 10px;border-radius:20px}nav a:hover{background:var(--mint)}
+main{padding:28px 0 70px}.section{padding:38px 0;scroll-margin-top:70px}.section h2{font-size:clamp(1.55rem,3vw,2.2rem);line-height:1.2;margin:0 0 12px}.lead{color:var(--muted);max-width:850px;margin:0 0 24px}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 6px 24px #183b2b08}.stat{grid-column:span 3}.stat strong{display:block;font-size:clamp(1.6rem,3vw,2.3rem);color:var(--green);line-height:1.2}.stat span{color:var(--muted);font-size:.92rem}.half{grid-column:span 6}.full{grid-column:span 12}.third{grid-column:span 4}
+.note{background:var(--sand);border-left:4px solid var(--gold);padding:14px 17px;border-radius:8px;color:#51452f;margin:18px 0}
+table{width:100%;border-collapse:collapse;font-size:.94rem}th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f0f6f2;color:#234b39;font-weight:750}tr:last-child td{border-bottom:0}.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:white}
+.barlist{display:grid;gap:13px}.barrow{display:grid;grid-template-columns:minmax(120px,1fr) 2fr auto;gap:12px;align-items:center;font-size:.92rem}.track{height:12px;background:#edf2ee;border-radius:20px;overflow:hidden}.fill{height:100%;background:var(--green);border-radius:20px}.fill.gold{background:var(--gold)}.small{font-size:.88rem;color:var(--muted)}
+.kicker{font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--green);font-weight:800}.callout{background:var(--mint);border-radius:18px;padding:22px}.callout h3{margin:0 0 8px}.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{background:white;border:1px solid var(--line);border-radius:14px;padding:16px}.step:before{counter-increment:step;content:counter(step);display:grid;place-items:center;background:var(--green);color:white;width:30px;height:30px;border-radius:50%;font-weight:800;margin-bottom:12px}
+footer{background:#17372b;color:#e8f3ed;padding:30px 22px}footer p{max-width:1120px;margin:5px auto}.muted{color:var(--muted)}ul{padding-left:22px}li{margin:6px 0}
+@media(max-width:760px){.stat{grid-column:span 6}.half,.third{grid-column:span 12}.steps{grid-template-columns:repeat(2,1fr)}.barrow{grid-template-columns:1fr auto}.barrow .track{grid-column:1/-1;grid-row:2}}
+@media(max-width:430px){.stat{grid-column:span 12}.steps{grid-template-columns:1fr}.hero{padding-top:55px}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="wrap">
+  <div class="eyebrow">Proyecto de investigación aplicada · Arequipa, Perú</div>
+  <h1>Construcción sostenible en Alto Selva Alegre</h1>
+  <p>Costos, ahorro energético y confort térmico. Comparación referencial entre una vivienda convencional y una propuesta sostenible diseñada para mejorar la habitabilidad frente al frío nocturno y el sobrecalentamiento diurno.</p>
+  <div class="chips"><span class="chip">Vivienda: 80 m²</span><span class="chip">4 ocupantes</span><span class="chip">1 nivel</span><span class="chip">Altitud referencial: 2,520 m s. n. m.</span></div>
+ </div>
+</header>
+<nav><div class="navinner">
+<a href="#resumen">Resumen</a><a href="#propuesta">Materiales</a><a href="#costos">Presupuesto</a><a href="#simulacion">Simulación</a><a href="#energia">Energía</a><a href="#aislamiento">Aislamiento</a><a href="#economia">Economía</a><a href="#plan">Plan y conclusiones</a>
+</div></nav>
+<main class="wrap">
+<section class="section" id="resumen">
+ <div class="kicker">01 · Panorama general</div><h2>¿Qué se evalúa?</h2>
+ <p class="lead">El estudio compara una vivienda convencional de 80 m² con otra que incorpora aislamiento, protección solar, ventanas de mejor desempeño, ventilación controlada, iluminación LED y calentamiento solar de agua. Se analiza si la inversión adicional se refleja en confort, menor consumo y retorno económico.</p>
+ <div class="grid">
+  <div class="card stat"><strong>S/ 200,000</strong><span>Costo referencial de vivienda convencional, sin terreno</span></div>
+  <div class="card stat"><strong>S/ 21,500</strong><span>Inversión adicional en mejoras sostenibles</span></div>
+  <div class="card stat"><strong>S/ 221,500</strong><span>Costo total estimado de la vivienda sostenible</span></div>
+  <div class="card stat"><strong>61.7%</strong><span>Reducción estimada de transferencia conductiva instantánea</span></div>
+ </div>
+ <div class="note"><b>Pregunta central:</b> ¿En qué medida una vivienda con materiales reciclados y ecoamigables mejora el confort térmico, reduce el consumo de energía y justifica su inversión frente a una convencional?</div>
+</section>
+<section class="section" id="propuesta">
+ <div class="kicker">02 · Diseño y materiales</div><h2>Propuesta de vivienda sostenible</h2>
+ <p class="lead">Los materiales y tecnologías se seleccionan por su posible aporte al aislamiento, la inercia térmica, la reducción de radiación absorbida y el menor consumo energético.</p>
+ <div class="tablewrap"><table><thead><tr><th>Material o tecnología</th><th>Aplicación</th><th>Beneficio esperado</th></tr></thead><tbody>
+ <tr><td>Celulosa reciclada</td><td>Techos y muros</td><td>Reduce la entrada y pérdida de calor.</td></tr>
+ <tr><td>Lana mineral reciclada</td><td>Techos</td><td>Disminuye la transferencia térmica.</td></tr>
+ <tr><td>Bloques de tierra estabilizada</td><td>Muros</td><td>Aportan inercia térmica.</td></tr>
+ <tr><td>Plástico reciclado</td><td>Elementos no estructurales</td><td>Reutiliza residuos.</td></tr>
+ <tr><td>Pintura reflectante</td><td>Techos</td><td>Reduce la absorción de radiación solar.</td></tr>
+ <tr><td>Vidrio doble</td><td>Ventanas</td><td>Disminuye el intercambio de calor.</td></tr>
+ <tr><td>Madera recuperada</td><td>Puertas y acabados</td><td>Aprovecha materiales reutilizados.</td></tr>
+ <tr><td>LED y terma solar</td><td>Iluminación y agua caliente</td><td>Reducen el consumo eléctrico.</td></tr>
+ </tbody></table></div>
+ <div class="note">Los materiales reciclados deben cumplir las normas técnicas de resistencia y seguridad. No todos son aptos para elementos estructurales; su uso debe ser evaluado por un profesional.</div>
+</section>
+<section class="section" id="costos">
+ <div class="kicker">03 · Inversión</div><h2>Presupuesto referencial</h2>
+ <p class="lead">Los montos corresponden al caso de estudio y no incluyen el terreno. Deben validarse con metrados, especificaciones y cotizaciones locales.</p>
+ <div class="grid">
+  <div class="card half"><h3>Vivienda convencional</h3><div class="tablewrap"><table><tbody>
+  <tr><td>Trabajos preliminares</td><td>S/ 8,000</td></tr><tr><td>Cimentación y estructuras</td><td>S/ 43,000</td></tr><tr><td>Muros y albañilería</td><td>S/ 27,000</td></tr><tr><td>Techo y cobertura</td><td>S/ 25,000</td></tr><tr><td>Instalaciones eléctricas y sanitarias</td><td>S/ 17,000</td></tr><tr><td>Puertas y ventanas</td><td>S/ 13,000</td></tr><tr><td>Pisos y revestimientos</td><td>S/ 35,000</td></tr><tr><td>Pintura y acabados</td><td>S/ 17,000</td></tr><tr><td>Instalaciones y detalles finales</td><td>S/ 15,000</td></tr><tr><th>TOTAL</th><th>S/ 200,000</th></tr>
+  </tbody></table></div></div>
+  <div class="card half"><h3>Mejoras sostenibles adicionales</h3><div class="tablewrap"><table><tbody>
+  <tr><td>Aislamiento térmico del techo</td><td>S/ 4,000</td></tr><tr><td>Protección solar y pintura reflectante</td><td>S/ 2,000</td></tr><tr><td>Material reciclado no estructural</td><td>S/ 3,000</td></tr><tr><td>Ventanas de mejor aislamiento</td><td>S/ 4,000</td></tr><tr><td>Iluminación LED</td><td>S/ 1,000</td></tr><tr><td>Ventilación natural controlada</td><td>S/ 2,000</td></tr><tr><td>Áreas verdes</td><td>S/ 1,500</td></tr><tr><td>Sistema solar térmico</td><td>S/ 4,000</td></tr><tr><th>TOTAL ADICIONAL</th><th>S/ 21,500</th></tr>
+  </tbody></table></div></div>
+ </div>
+ <div class="callout" style="margin-top:16px"><h3>Comparación de inversión</h3><div class="barlist">
+ <div class="barrow"><span>Convencional</span><div class="track"><div class="fill" style="width:90.3%"></div></div><b>S/ 200,000</b></div>
+ <div class="barrow"><span>Sostenible</span><div class="track"><div class="fill gold" style="width:100%"></div></div><b>S/ 221,500</b></div>
+ </div><p class="small">La alternativa sostenible representa aproximadamente 10.75% más que la convencional.</p></div>
+</section>
+<section class="section" id="simulacion">
+ <div class="kicker">04 · Parámetros y resultados</div><h2>Datos de entrada de la simulación</h2>
+ <div class="tablewrap"><table><thead><tr><th>Parámetro</th><th>Convencional</th><th>Sostenible</th></tr></thead><tbody>
+ <tr><td>Área y altura</td><td>80 m²; 2.6 m</td><td>80 m²; 2.6 m</td></tr>
+ <tr><td>Techo</td><td>Concreto sin aislamiento; U = 2.1 W/m²K</td><td>Aislado con celulosa/lana; U = 0.55 W/m²K</td></tr>
+ <tr><td>Muros</td><td>Ladrillo tarrajeado; U = 2.0 W/m²K</td><td>Tierra estabilizada con aislamiento; U = 0.9 W/m²K</td></tr>
+ <tr><td>Ventanas (12 m²)</td><td>Vidrio simple; U = 5.8; factor solar 0.80</td><td>Doble acristalamiento; U = 3.0; factor solar 0.55</td></tr>
+ <tr><td>Absortancia del techo</td><td>0.75</td><td>0.30</td></tr>
+ <tr><td>Renovaciones de aire</td><td>0.8 ren/h</td><td>0.5 ren/h con ventilación nocturna</td></tr>
+ <tr><td>Iluminación</td><td>Fluorescente compacta 23 W</td><td>LED 9 W</td></tr>
+ <tr><td>Agua caliente</td><td>Eléctrica</td><td>Terma solar; fracción solar 70%</td></tr>
+ <tr><td>Clima de referencia</td><td colspan="2">Media anual supuesta 16 °C; oscilación diaria aproximada de 14 °C; radiación alta. Escenarios: actual, +1 °C y +2 °C.</td></tr>
+ <tr><td>Tarifa eléctrica</td><td colspan="2">S/ 0.75/kWh</td></tr>
+ </tbody></table></div>
+ <div class="note">Son supuestos de partida; deben reemplazarse por datos horarios de SENAMHI y fichas técnicas verificables.</div>
+ <h2 style="margin-top:30px">Temperaturas interiores estimadas</h2>
+ <p class="lead">Promedios mínimos y máximos del modelo simplificado, expresados en °C.</p>
+ <div class="tablewrap"><table><thead><tr><th>Escenario</th><th>Vivienda</th><th>Claude</th><th>ChatGPT*</th><th>Gemini</th><th>Promedio</th></tr></thead><tbody>
+ <tr><td>Actual</td><td>Convencional</td><td>15.4–34.0</td><td>15.4–34.0</td><td>15.2–34.3</td><td><b>15.3–34.1</b></td></tr>
+ <tr><td>Actual</td><td>Sostenible</td><td>18.8–26.4</td><td>18.8–26.4</td><td>18.7–26.6</td><td><b>18.8–26.5</b></td></tr>
+ <tr><td>+1 °C</td><td>Convencional</td><td>16.4–35.0</td><td>16.4–35.0</td><td>16.2–35.3</td><td><b>16.3–35.1</b></td></tr>
+ <tr><td>+1 °C</td><td>Sostenible</td><td>19.0–27.4</td><td>19.0–27.4</td><td>18.9–27.6</td><td><b>19.0–27.5</b></td></tr>
+ <tr><td>+2 °C</td><td>Convencional</td><td>17.3–36.0</td><td>17.3–36.0</td><td>17.1–36.3</td><td><b>17.2–36.1</b></td></tr>
+ <tr><td>+2 °C</td><td>Sostenible</td><td>19.1–28.4</td><td>19.1–28.4</td><td>19.0–28.7</td><td><b>19.1–28.5</b></td></tr>
+ </tbody></table></div>
+ <p class="small">*Los valores de ChatGPT reproducen como referencia el modelo simplificado; Gemini aporta una corrida de contraste con los mismos supuestos.</p>
+ <h2 style="margin-top:30px">Horas fuera del rango de confort (18–27 °C)</h2>
+ <div class="grid">
+  <div class="card half"><h3>Clima actual</h3><div class="barlist">
+   <div class="barrow"><span>Convencional</span><div class="track"><div class="fill gold" style="width:96.6%"></div></div><b>48.3%</b></div>
+   <div class="barrow"><span>Sostenible</span><div class="track"><div class="fill" style="width:0%"></div></div><b>0%</b></div>
+  </div></div>
+  <div class="card half"><h3>Escenario +2 °C</h3><div class="barlist">
+   <div class="barrow"><span>Convencional</span><div class="track"><div class="fill gold" style="width:99.4%"></div></div><b>49.7%</b></div>
+   <div class="barrow"><span>Sostenible</span><div class="track"><div class="fill" style="width:27.4%"></div></div><b>13.7%</b></div>
+  </div></div>
+ </div>
+ <p class="small">Promedios de las tres herramientas: actual, convencional 48.3% y sostenible 0.0%; +1 °C, 49.3% y 3.3%; +2 °C, 49.7% y 13.7%.</p>
+</section>
+<section class="section" id="energia">
+ <div class="kicker">05 · Consumo</div><h2>Consumo y ahorro energético anual</h2>
+ <div class="tablewrap"><table><thead><tr><th>Uso final</th><th>Convencional</th><th>Sostenible</th><th>Ahorro anual</th></tr></thead><tbody>
+ <tr><td>Agua caliente sanitaria</td><td>1,857 kWh</td><td>557 kWh</td><td><b>1,300 kWh</b></td></tr>
+ <tr><td>Iluminación interior</td><td>335 kWh</td><td>135 kWh</td><td><b>200 kWh</b></td></tr>
+ <tr><td>Climatización</td><td>900–1,400 kWh</td><td>450–800 kWh</td><td><b>300–600 kWh</b></td></tr>
+ <tr><th>TOTAL CONSERVADOR</th><th>3,092–3,592 kWh</th><th>1,142–1,492 kWh</th><th>1,800–2,100 kWh</th></tr>
+ </tbody></table></div>
+ <div class="grid" style="margin-top:16px">
+  <div class="card stat"><strong>1,300</strong><span>kWh/año ahorrados en agua caliente</span></div>
+  <div class="card stat"><strong>200</strong><span>kWh/año ahorrados en iluminación</span></div>
+  <div class="card stat"><strong>300–600</strong><span>kWh/año ahorrados en climatización</span></div>
+  <div class="card stat"><strong>1,800–2,100</strong><span>kWh/año de ahorro total estimado</span></div>
+ </div>
+ <div class="note">El ahorro de la terma solar supone que el agua se calienta actualmente con electricidad. Si se usa GLP, el ahorro se reflejaría en el consumo de gas y no en la factura eléctrica.</div>
+</section>
+<section class="section" id="aislamiento">
+ <div class="kicker">06 · Desempeño de la envolvente</div><h2>Reducción de transferencia térmica</h2>
+ <p class="lead">Se utiliza Q = U × A × ΔT, con una diferencia de temperatura de 10 °C. Los valores son tasas instantáneas de transferencia conductiva.</p>
+ <div class="tablewrap"><table><thead><tr><th>Elemento</th><th>Convencional</th><th>Sostenible</th><th>Reducción</th></tr></thead><tbody>
+ <tr><td>Techo (80 m²)</td><td>1,680 W</td><td>440 W</td><td>73.8%</td></tr>
+ <tr><td>Muros (81.6 m² netos)</td><td>1,632 W</td><td>734.4 W</td><td>55.0%</td></tr>
+ <tr><td>Ventanas (12 m²)</td><td>696 W</td><td>360 W</td><td>48.3%</td></tr>
+ <tr><th>Envolvente total</th><th>4,008 W</th><th>1,534.4 W</th><th>61.7%</th></tr>
+ </tbody></table></div>
+ <div class="card" style="margin-top:16px"><h3>Transferencia total estimada (W)</h3><div class="barlist">
+ <div class="barrow"><span>Convencional</span><div class="track"><div class="fill gold" style="width:100%"></div></div><b>4,008 W</b></div>
+ <div class="barrow"><span>Sostenible</span><div class="track"><div class="fill" style="width:38.3%"></div></div><b>1,534.4 W</b></div>
+ </div></div>
+ <p class="small">Estas tasas instantáneas no equivalen directamente al ahorro anual de electricidad.</p>
+</section>
+<section class="section" id="economia">
+ <div class="kicker">07 · Viabilidad financiera</div><h2>Análisis económico</h2>
+ <p class="lead">Con tarifa de S/ 0.75/kWh, el ahorro anual estimado equivale a S/ 1,350–1,575. Para la inversión completa de S/ 21,500, el retorno simple se ubica entre 13.7 y 15.9 años.</p>
+ <div class="tablewrap"><table><thead><tr><th>Escenario</th><th>Retorno simple</th><th>VAN a 25 años</th></tr></thead><tbody>
+ <tr><td>S/ 0.75 sin alza; 1,800 kWh</td><td>15.9 años</td><td>−S/ 7,089</td></tr>
+ <tr><td>S/ 0.75 sin alza; 2,100 kWh</td><td>13.7 años</td><td>−S/ 4,687</td></tr>
+ <tr><td>S/ 0.75 alza 3%; 1,800 kWh</td><td>13.2 años</td><td>−S/ 2,755</td></tr>
+ <tr><td>S/ 0.75 alza 3%; 2,100 kWh</td><td>11.6 años</td><td>+S/ 370</td></tr>
+ <tr><td>S/ 0.90 alza 3%; 2,100 kWh</td><td>9.9 años</td><td>+S/ 4,743</td></tr>
+ <tr><td>S/ 0.60 sin alza; 1,800 kWh</td><td>19.9 años</td><td>−S/ 9,971</td></tr>
+ </tbody></table></div>
+ <h3 style="margin-top:28px">Comparación de paquetes de mejoras</h3>
+ <div class="tablewrap"><table><thead><tr><th>Paquete</th><th>Inversión</th><th>Ahorro anual</th><th>Retorno</th><th>VAN 25 años</th></tr></thead><tbody>
+ <tr><td>Terma solar y LED</td><td>S/ 5,000</td><td>1,500 kWh</td><td>4.4 años</td><td>+S/ 7,009</td></tr>
+ <tr><td>Paquete completo</td><td>S/ 21,500</td><td>1,800–2,100 kWh</td><td>13.7–15.9 años</td><td>−S/ 7,089 a −S/ 4,687</td></tr>
+ <tr><td>Sin terma solar</td><td>S/ 17,500</td><td>500–800 kWh</td><td>Más de 25 años</td><td>−S/ 13,497 a −S/ 11,095</td></tr>
+ </tbody></table></div>
+ <div class="note"><b>Lectura económica:</b> la terma solar y la iluminación LED forman el paquete con mejor retorno estimado. El aislamiento, las ventanas y la ventilación aportan principalmente confort térmico y habitabilidad. Los valores del paquete completo varían según el escenario tarifario; revisar la tabla de escenarios antes de comparar.</div>
+</section>
+<section class="section" id="plan">
+ <div class="kicker">08 · Implementación</div><h2>Propuestas de mejora del diseño</h2>
+ <div class="grid">
+  <div class="card third"><h3>Proteger del sol</h3><p>Instalar aleros o parasoles en ventanas expuestas y utilizar pintura reflectante en la cubierta.</p></div>
+  <div class="card third"><h3>Aislar la envolvente</h3><p>Priorizar el techo, mejorar el aislamiento de muros e incorporar masa térmica.</p></div>
+  <div class="card third"><h3>Controlar el aire</h3><p>Sellar uniones de puertas y ventanas y ventilar durante la noche, especialmente en escenarios +1 °C y +2 °C.</p></div>
+  <div class="card third"><h3>Aprovechar el sol</h3><p>Captar radiación diurna de forma controlada e instalar sistema solar térmico para agua caliente.</p></div>
+  <div class="card third"><h3>Incorporar vegetación</h3><p>Usar especies adaptadas al clima seco de Arequipa.</p></div>
+  <div class="card third"><h3>Ejecutar por etapas</h3><p>Comenzar por terma solar e iluminación LED y continuar con las mejoras de la envolvente.</p></div>
+ </div>
+ <h2 style="margin-top:34px">Cronograma de investigación (8 semanas)</h2>
+ <div class="steps">
+  <div class="step"><b>Semana 1</b><br>Revisión del clima y consulta de SENAMHI.</div>
+  <div class="step"><b>Semana 2</b><br>Selección de materiales y fichas técnicas.</div>
+  <div class="step"><b>Semana 3</b><br>Presupuestos y datos de entrada.</div>
+  <div class="step"><b>Semana 4</b><br>Primera ronda con ChatGPT, Claude y Gemini.</div>
+  <div class="step"><b>Semana 5</b><br>Repetición y registro de simulaciones.</div>
+  <div class="step"><b>Semana 6</b><br>Comparación y verificación en Excel.</div>
+  <div class="step"><b>Semana 7</b><br>Análisis de costos, ahorro y VAN.</div>
+  <div class="step"><b>Semana 8</b><br>Informe y exposición.</div>
+ </div>
+ <h2 style="margin-top:34px">Limitaciones del estudio</h2>
+ <ul>
+  <li>Las herramientas de IA apoyan el análisis, pero no reemplazan un software de simulación térmica dinámica.</li>
+  <li>Los resultados de Claude proceden de un modelo horario simplificado con clima sintético; ChatGPT reproduce ese resultado como referencia y Gemini aporta un contraste.</li>
+  <li>Los costos y la tarifa de S/ 0.75/kWh son referenciales y deben verificarse con cotizaciones y recibos reales.</li>
+  <li>El ahorro depende de los hábitos de consumo y de la fuente de energía usada para calentar el agua.</li>
+  <li>Se recomienda medir temperaturas reales con registradores de datos y utilizar información meteorológica horaria.</li>
+ </ul>
+ <div class="callout"><h3>Conclusión</h3><p>La propuesta sostenible mejora la habitabilidad al reducir el sobrecalentamiento diurno y las pérdidas de calor durante las noches frías. En el escenario climático actual, la temperatura interior sostenible estimada se sitúa entre 18.7 y 26.6 °C y las pérdidas conductivas se reducen 61.7%. La terma solar y la iluminación LED presentan el mejor retorno económico estimado (4.4 años). El aislamiento y las ventanas aportan sobre todo confort; ante escenarios de +1 °C y +2 °C se requiere reforzar la protección solar y la ventilación natural. Los resultados deben validarse con datos meteorológicos, cotizaciones y mediciones reales.</p></div>
+</section>
+<section class="section">
+ <div class="kicker">Fuentes y referencias</div><h2>Fuentes de consulta</h2>
+ <ul>
+  <li><a href="https://www.senamhi.gob.pe/" target="_blank" rel="noopener">SENAMHI</a> – información meteorológica.</li>
+  <li><a href="https://observatorio.ceplan.gob.pe/" target="_blank" rel="noopener">CEPLAN – Observatorio</a>.</li>
+  <li><a href="https://www.munialtoselvaalegre.gob.pe/" target="_blank" rel="noopener">Municipalidad Distrital de Alto Selva Alegre</a>.</li>
+  <li><a href="https://www.gob.pe/vivienda" target="_blank" rel="noopener">Ministerio de Vivienda, Construcción y Saneamiento</a>.</li>
+ </ul>
+ <p class="small">El documento de trabajo menciona la norma EM.110 del Reglamento Nacional de Edificaciones, el D.S. N.º 006-2014-VIVIENDA y estudios sobre envolventes térmicas y confort. Verificar los datos bibliográficos y la versión vigente de las normas antes de citarlos formalmente. Las cifras de costos, tarifa, clima y simulaciones de este proyecto son supuestos del caso de estudio y no cifras publicadas por las entidades enlazadas.</p>
+</section>
+</main>
+<footer><p><b>Construcción sostenible en Alto Selva Alegre</b></p><p>Proyecto de investigación aplicada · Contenido referencial elaborado a partir del informe del proyecto.</p><p class="small" style="color:#c6d9ce">Las simulaciones son estimaciones simplificadas; no representan mediciones de una vivienda construida ni una certificación técnica.</p></footer>
+</body></html>
